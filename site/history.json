@@ -1,6 +1,6 @@
 {
   "schema": "cbsrm-history/1.0.0",
-  "generated_at_utc": "2026-12-04T20:56:07Z",
+  "generated_at_utc": "2026-12-05T20:36:31Z",
   "quarters": [
     "1999Q1",
     "1999Q2",
@@ -737,7 +737,7 @@
         "2026Q1": 0.184358,
         "2026Q2": 0.189109,
         "2026Q3": 0.11744,
-        "2026Q4": 0.163185
+        "2026Q4": 0.173566
       }
     },
     {
@@ -1113,5 +1113,5 @@
     "FRED"
   ],
   "disclaimer": "Historical quarterly readings reproduced from public data (ECB SDMX + FRED), at each provider's quarter-end observation. Risk measurement — not investment advice.",
-  "output_sha256": "8b78d872d111ddb77f8883125a88056205dc3504872e6eb93e55296414272cfd"
+  "output_sha256": "6da79b83cf08843600626bf070e428afa2f3bc48afc7934464b963a83487eba8"
 }

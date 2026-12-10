@@ -1,6 +1,6 @@
 {
   "schema": "cbsrm-current-conditions/1.0.0",
-  "generated_at_utc": "2026-12-08T23:36:20Z",
+  "generated_at_utc": "2026-12-10T03:13:18Z",
   "readings": [
     {
       "id": "ECB-CISS-US",
@@ -9,9 +9,9 @@
       "unit": "index 0–1",
       "source": "ECB SDMX",
       "status": "ok",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-08",
       "fmt": "ratio",
-      "value": 0.017413,
+      "value": 0.01697,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -21,9 +21,9 @@
       "unit": "index 0–1",
       "source": "ECB SDMX",
       "status": "ok",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-08",
       "fmt": "ratio",
-      "value": 0.031305,
+      "value": 0.025245,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -33,9 +33,9 @@
       "unit": "index 0–1",
       "source": "ECB SDMX",
       "status": "ok",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-08",
       "fmt": "ratio",
-      "value": 0.027061,
+      "value": 0.026861,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -45,9 +45,9 @@
       "unit": "z · 0 = normal",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-11-27",
+      "as_of": "2026-12-04",
       "fmt": "signed",
-      "value": -0.143,
+      "value": -0.4519,
       "interpretation": "0 = normal conditions; >0 above-average stress; <0 below-average. Weekly-Thursday cadence."
     },
     {
@@ -57,9 +57,9 @@
       "unit": "Estrella–Mishkin",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "fmt": "probability",
-      "value": 0.178141,
+      "value": 0.193934,
       "interpretation": "Recession probability 12 months out, conditional on current 10Y-3M Treasury spread, via Estrella-Mishkin probit. Persistent inversion = run-length >= 60 trading days."
     },
     {
@@ -93,9 +93,9 @@
       "unit": "bps",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "fmt": "bps",
-      "value": 363.0,
+      "value": 360.0,
       "state": "CREDIT_NORMAL",
       "interpretation": "HY OAS regime classifier. Level >= 1000 bps OR 1-month change >= 200 bps signals acute credit stress."
     }
@@ -110,5 +110,5 @@
     "FRED"
   ],
   "disclaimer": "Latest available public readings, each dated to its provider's last publication. Risk measurement — not investment advice.",
-  "output_sha256": "0c29a8dfb09c51388cbd2eda7af0783c6fa054328244b158c3203f3949d53add"
+  "output_sha256": "e16e49d5365815d799e309ca4f158057c96ff68d5cb4dbbbd8399cdc3fe107a6"
 }

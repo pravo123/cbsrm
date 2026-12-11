@@ -1,6 +1,6 @@
 {
   "schema": "cbsrm-current-conditions/1.0.0",
-  "generated_at_utc": "2026-12-10T03:13:18Z",
+  "generated_at_utc": "2026-12-11T05:55:53Z",
   "readings": [
     {
       "id": "ECB-CISS-US",
@@ -9,9 +9,9 @@
       "unit": "index 0–1",
       "source": "ECB SDMX",
       "status": "ok",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "fmt": "ratio",
-      "value": 0.01697,
+      "value": 0.013681,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -21,9 +21,9 @@
       "unit": "index 0–1",
       "source": "ECB SDMX",
       "status": "ok",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "fmt": "ratio",
-      "value": 0.025245,
+      "value": 0.023052,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -33,9 +33,9 @@
       "unit": "index 0–1",
       "source": "ECB SDMX",
       "status": "ok",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "fmt": "ratio",
-      "value": 0.026861,
+      "value": 0.020761,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -57,9 +57,9 @@
       "unit": "Estrella–Mishkin",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "fmt": "probability",
-      "value": 0.193934,
+      "value": 0.189109,
       "interpretation": "Recession probability 12 months out, conditional on current 10Y-3M Treasury spread, via Estrella-Mishkin probit. Persistent inversion = run-length >= 60 trading days."
     },
     {
@@ -93,9 +93,9 @@
       "unit": "bps",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "fmt": "bps",
-      "value": 360.0,
+      "value": 365.0,
       "state": "CREDIT_NORMAL",
       "interpretation": "HY OAS regime classifier. Level >= 1000 bps OR 1-month change >= 200 bps signals acute credit stress."
     }
@@ -110,5 +110,5 @@
     "FRED"
   ],
   "disclaimer": "Latest available public readings, each dated to its provider's last publication. Risk measurement — not investment advice.",
-  "output_sha256": "e16e49d5365815d799e309ca4f158057c96ff68d5cb4dbbbd8399cdc3fe107a6"
+  "output_sha256": "a3e003e0cad2a6b9a5b374d5aca9ae0eca65d12170b8b81c94c22a6ec409fcff"
 }

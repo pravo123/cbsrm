@@ -1,6 +1,6 @@
 {
   "schema": "cbsrm-current-conditions/1.0.0",
-  "generated_at_utc": "2026-12-15T10:07:30Z",
+  "generated_at_utc": "2026-12-16T05:58:57Z",
   "readings": [
     {
       "id": "ECB-CISS-US",
@@ -11,7 +11,7 @@
       "status": "ok",
       "as_of": "2026-12-11",
       "fmt": "ratio",
-      "value": 0.017523,
+      "value": 0.032388,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -23,7 +23,7 @@
       "status": "ok",
       "as_of": "2026-12-11",
       "fmt": "ratio",
-      "value": 0.01645,
+      "value": 0.016461,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -35,7 +35,7 @@
       "status": "ok",
       "as_of": "2026-12-11",
       "fmt": "ratio",
-      "value": 0.011147,
+      "value": 0.011222,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -57,9 +57,9 @@
       "unit": "Estrella–Mishkin",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "fmt": "probability",
-      "value": 0.20548,
+      "value": 0.208852,
       "interpretation": "Recession probability 12 months out, conditional on current 10Y-3M Treasury spread, via Estrella-Mishkin probit. Persistent inversion = run-length >= 60 trading days."
     },
     {
@@ -93,9 +93,9 @@
       "unit": "bps",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14",
       "fmt": "bps",
-      "value": 380.0,
+      "value": 385.0,
       "state": "CREDIT_NORMAL",
       "interpretation": "HY OAS regime classifier. Level >= 1000 bps OR 1-month change >= 200 bps signals acute credit stress."
     }
@@ -110,5 +110,5 @@
     "FRED"
   ],
   "disclaimer": "Latest available public readings, each dated to its provider's last publication. Risk measurement — not investment advice.",
-  "output_sha256": "438d5e78db0e69d2f9188be8c23a9ab8a602fa3dcbadcd4ab499887ff3177d30"
+  "output_sha256": "5598de28699497f20251526d72e8c456be515bb48618f8b474e832c124c612bd"
 }

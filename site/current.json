@@ -1,6 +1,6 @@
 {
   "schema": "cbsrm-current-conditions/1.0.0",
-  "generated_at_utc": "2026-12-16T05:58:57Z",
+  "generated_at_utc": "2026-12-16T21:09:12Z",
   "readings": [
     {
       "id": "ECB-CISS-US",
@@ -9,9 +9,9 @@
       "unit": "index 0–1",
       "source": "ECB SDMX",
       "status": "ok",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "fmt": "ratio",
-      "value": 0.032388,
+      "value": 0.0197,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -21,9 +21,9 @@
       "unit": "index 0–1",
       "source": "ECB SDMX",
       "status": "ok",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "fmt": "ratio",
-      "value": 0.016461,
+      "value": 0.012728,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -33,9 +33,9 @@
       "unit": "index 0–1",
       "source": "ECB SDMX",
       "status": "ok",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-15",
       "fmt": "ratio",
-      "value": 0.011222,
+      "value": 0.010161,
       "interpretation": "Values in [0, 1]. Levels above ~0.4 historically associated with broad financial-stability events. Daily cadence."
     },
     {
@@ -45,9 +45,9 @@
       "unit": "z · 0 = normal",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-11",
       "fmt": "signed",
-      "value": -0.4519,
+      "value": -0.2243,
       "interpretation": "0 = normal conditions; >0 above-average stress; <0 below-average. Weekly-Thursday cadence."
     },
     {
@@ -93,9 +93,9 @@
       "unit": "bps",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "fmt": "bps",
-      "value": 385.0,
+      "value": 391.0,
       "state": "CREDIT_NORMAL",
       "interpretation": "HY OAS regime classifier. Level >= 1000 bps OR 1-month change >= 200 bps signals acute credit stress."
     }
@@ -110,5 +110,5 @@
     "FRED"
   ],
   "disclaimer": "Latest available public readings, each dated to its provider's last publication. Risk measurement — not investment advice.",
-  "output_sha256": "5598de28699497f20251526d72e8c456be515bb48618f8b474e832c124c612bd"
+  "output_sha256": "11b84d14bfc1096a4509685a66cd096a7a962dce2505b7d1f3a878071a921b48"
 }

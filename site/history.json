@@ -1,6 +1,6 @@
 {
   "schema": "cbsrm-history/1.0.0",
-  "generated_at_utc": "2026-12-20T17:22:33Z",
+  "generated_at_utc": "2026-12-21T21:07:21Z",
   "quarters": [
     "1999Q1",
     "1999Q2",
@@ -249,7 +249,7 @@
         "2026Q1": 0.032262,
         "2026Q2": 0.009529,
         "2026Q3": 0.009177,
-        "2026Q4": 0.018085
+        "2026Q4": 0.016894
       }
     },
     {
@@ -371,7 +371,7 @@
         "2026Q1": 0.055336,
         "2026Q2": 0.009809,
         "2026Q3": 0.013275,
-        "2026Q4": 0.015335
+        "2026Q4": 0.01471
       }
     },
     {
@@ -493,7 +493,7 @@
         "2026Q1": 0.092894,
         "2026Q2": 0.007337,
         "2026Q3": 0.012113,
-        "2026Q4": 0.014639
+        "2026Q4": 0.016671
       }
     },
     {
@@ -1089,7 +1089,7 @@
         "2026Q1": 328.0,
         "2026Q2": 275.0,
         "2026Q3": 312.0,
-        "2026Q4": 371.0
+        "2026Q4": 365.0
       },
       "states": {
         "2023Q4": "CREDIT_BENIGN",
@@ -1113,5 +1113,5 @@
     "FRED"
   ],
   "disclaimer": "Historical quarterly readings reproduced from public data (ECB SDMX + FRED), at each provider's quarter-end observation. Risk measurement — not investment advice.",
-  "output_sha256": "9458782ce7cf7ec35485b4572ce776c3e551048bbc69f485329a7ae9b787d090"
+  "output_sha256": "3f0f960a1c76e7d36c073ef6a2f4559abdb2a78acf827c4a8e93fe3d5c4dd722"
 }

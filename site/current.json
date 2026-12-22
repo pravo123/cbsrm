@@ -1,6 +1,6 @@
 {
   "schema": "cbsrm-current-conditions/1.0.0",
-  "generated_at_utc": "2026-12-21T21:07:10Z",
+  "generated_at_utc": "2026-12-22T19:24:03Z",
   "readings": [
     {
       "id": "ECB-CISS-US",
@@ -57,9 +57,9 @@
       "unit": "Estrella–Mishkin",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "fmt": "probability",
-      "value": 0.190709,
+      "value": 0.189109,
       "interpretation": "Recession probability 12 months out, conditional on current 10Y-3M Treasury spread, via Estrella-Mishkin probit. Persistent inversion = run-length >= 60 trading days."
     },
     {
@@ -69,7 +69,7 @@
       "unit": "composite",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-18",
       "fmt": "state",
       "state": "TRANSITION_DOWN"
     },
@@ -93,9 +93,9 @@
       "unit": "bps",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "fmt": "bps",
-      "value": 365.0,
+      "value": 357.0,
       "state": "CREDIT_NORMAL",
       "interpretation": "HY OAS regime classifier. Level >= 1000 bps OR 1-month change >= 200 bps signals acute credit stress."
     }
@@ -110,5 +110,5 @@
     "FRED"
   ],
   "disclaimer": "Latest available public readings, each dated to its provider's last publication. Risk measurement — not investment advice.",
-  "output_sha256": "d415ebaa4547398d0e73da5af6211819da32dd0c923e6ee087e9c1aa3cb1abd3"
+  "output_sha256": "196e412a49a4377cc1890245101d26edbd3d40a4b497995402e975615bfdc44e"
 }

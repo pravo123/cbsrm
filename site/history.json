@@ -1,6 +1,6 @@
 {
   "schema": "cbsrm-history/1.0.0",
-  "generated_at_utc": "2026-12-21T21:07:21Z",
+  "generated_at_utc": "2026-12-22T19:24:15Z",
   "quarters": [
     "1999Q1",
     "1999Q2",
@@ -737,7 +737,7 @@
         "2026Q1": 0.184358,
         "2026Q2": 0.189109,
         "2026Q3": 0.11744,
-        "2026Q4": 0.190709
+        "2026Q4": 0.189109
       }
     },
     {
@@ -1089,7 +1089,7 @@
         "2026Q1": 328.0,
         "2026Q2": 275.0,
         "2026Q3": 312.0,
-        "2026Q4": 365.0
+        "2026Q4": 357.0
       },
       "states": {
         "2023Q4": "CREDIT_BENIGN",
@@ -1113,5 +1113,5 @@
     "FRED"
   ],
   "disclaimer": "Historical quarterly readings reproduced from public data (ECB SDMX + FRED), at each provider's quarter-end observation. Risk measurement — not investment advice.",
-  "output_sha256": "3f0f960a1c76e7d36c073ef6a2f4559abdb2a78acf827c4a8e93fe3d5c4dd722"
+  "output_sha256": "a3e7931959254bef64211683bc1e1be1956648b71e4dc3be1ba188ed85bf11ae"
 }

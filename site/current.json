@@ -1,6 +1,6 @@
 {
   "schema": "cbsrm-current-conditions/1.0.0",
-  "generated_at_utc": "2026-12-28T22:35:44Z",
+  "generated_at_utc": "2026-12-29T20:03:10Z",
   "readings": [
     {
       "id": "ECB-CISS-US",
@@ -93,9 +93,9 @@
       "unit": "bps",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-28",
       "fmt": "bps",
-      "value": 353.0,
+      "value": 352.0,
       "state": "CREDIT_NORMAL",
       "interpretation": "HY OAS regime classifier. Level >= 1000 bps OR 1-month change >= 200 bps signals acute credit stress."
     }
@@ -110,5 +110,5 @@
     "FRED"
   ],
   "disclaimer": "Latest available public readings, each dated to its provider's last publication. Risk measurement — not investment advice.",
-  "output_sha256": "19061f92ccac616c887b54af38954eacb1a535b3b865ab02398abca50b24bb1e"
+  "output_sha256": "38f7fc9949cc507161216739e99a04977dc08faf458e6cc2e826e3cb0596dba9"
 }

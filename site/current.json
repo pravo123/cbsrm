@@ -1,6 +1,6 @@
 {
   "schema": "cbsrm-current-conditions/1.0.0",
-  "generated_at_utc": "2026-12-31T19:55:55Z",
+  "generated_at_utc": "2027-01-01T19:56:38Z",
   "readings": [
     {
       "id": "ECB-CISS-US",
@@ -57,9 +57,9 @@
       "unit": "Estrella–Mishkin",
       "source": "FRED",
       "status": "ok",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "fmt": "probability",
-      "value": 0.184358,
+      "value": 0.161736,
       "interpretation": "Recession probability 12 months out, conditional on current 10Y-3M Treasury spread, via Estrella-Mishkin probit. Persistent inversion = run-length >= 60 trading days."
     },
     {
@@ -110,5 +110,5 @@
     "FRED"
   ],
   "disclaimer": "Latest available public readings, each dated to its provider's last publication. Risk measurement — not investment advice.",
-  "output_sha256": "43497cfcd3908a4b9ae7e522003308f6d77ef1e062b1af36dac51350e049f2f4"
+  "output_sha256": "e09c1a8ec41940d9171a917d28a5c6e7b8db8f6c485c4153d290f2ddc36f9d18"
 }
